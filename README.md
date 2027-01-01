@@ -68,14 +68,6 @@ Here are some ideas to get you started:
 
 ---
 
-### Trophies
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=yuvanharshaj&theme=radical&margin-w=6" alt="Yuvan Harshaj GitHub Trophies" />
-</div>
-
----
-
 <!-- Optional: uncomment and replace with your Holopin username if you have one
 ### Badges
 
